@@ -1,0 +1,79 @@
+{
+    "generated": "2026-01-18 11:57:47",
+    "summary": {
+        "total_pages": 5,
+        "mobile_friendly_pages": "5/5",
+        "average_page_speed": 2.04,
+        "total_backlinks": 176,
+        "average_content_length": 1740,
+        "average_meta_description_length": 16,
+        "average_seo_score": 72
+    },
+    "pages": [
+        {
+            "page_number": 1,
+            "url": "https://example.com",
+            "title": "Home",
+            "meta_description": "Welcome to our site",
+            "h1": "Welcome to Example",
+            "content_length": 1500,
+            "mobile_friendly": "Yes",
+            "page_speed": 2.3,
+            "backlinks": 45,
+            "seo_score": 80
+        },
+        {
+            "page_number": 2,
+            "url": "https://example.com/about",
+            "title": "About Us",
+            "meta_description": "Learn more about us",
+            "h1": "About Our Company",
+            "content_length": 2100,
+            "mobile_friendly": "Yes",
+            "page_speed": 1.8,
+            "backlinks": 32,
+            "seo_score": 80
+        },
+        {
+            "page_number": 3,
+            "url": "https://example.com/services",
+            "title": "Services",
+            "meta_description": "Our services page",
+            "h1": "Services We Offer",
+            "content_length": 1800,
+            "mobile_friendly": "Yes",
+            "page_speed": 2.1,
+            "backlinks": 28,
+            "seo_score": 80
+        },
+        {
+            "page_number": 4,
+            "url": "https://example.com/blog",
+            "title": "Blog",
+            "meta_description": "Latest articles",
+            "h1": "Blog Posts",
+            "content_length": 2500,
+            "mobile_friendly": "Yes",
+            "page_speed": 2.5,
+            "backlinks": 56,
+            "seo_score": 80
+        },
+        {
+            "page_number": 5,
+            "url": "https://example.com/contact",
+            "title": "Contact",
+            "meta_description": "Get in touch",
+            "h1": "Contact Us",
+            "content_length": 800,
+            "mobile_friendly": "Yes",
+            "page_speed": 1.5,
+            "backlinks": 15,
+            "seo_score": 40
+        }
+    ],
+    "recommendations": [
+        "Build backlinks for 1 page(s) with fewer than 20 backlinks",
+        "Expand content on 1 page(s) with fewer than 1500 words",
+        "Expand meta descriptions on 5 page(s) to at least 120 characters"
+    ]
+}

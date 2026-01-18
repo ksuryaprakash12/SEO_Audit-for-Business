@@ -1,0 +1,76 @@
+============================================================
+SEO AUDIT REPORT - SMALL BUSINESS
+Generated: 2026-01-18 11:05:34
+============================================================
+
+SUMMARY STATISTICS
+------------------------------------------------------------
+Total Pages Analyzed: 5
+Mobile Friendly Pages: 5/5
+Average Page Speed: 2.04s
+Total Backlinks: 176
+Average Content Length: 1740 words
+Average Meta Description Length: 16 characters
+Average SEO Score: 72/100
+
+PAGE ANALYSIS
+------------------------------------------------------------
+
+Page 1: https://example.com
+  Title: Home
+  Meta Description: Welcome to our site
+  H1: Welcome to Example
+  Content Length: 1500 words
+  Mobile Friendly: Yes
+  Page Speed: 2.3s
+  Backlinks: 45
+  SEO Score: 80/100
+
+Page 2: https://example.com/about
+  Title: About Us
+  Meta Description: Learn more about us
+  H1: About Our Company
+  Content Length: 2100 words
+  Mobile Friendly: Yes
+  Page Speed: 1.8s
+  Backlinks: 32
+  SEO Score: 80/100
+
+Page 3: https://example.com/services
+  Title: Services
+  Meta Description: Our services page
+  H1: Services We Offer
+  Content Length: 1800 words
+  Mobile Friendly: Yes
+  Page Speed: 2.1s
+  Backlinks: 28
+  SEO Score: 80/100
+
+Page 4: https://example.com/blog
+  Title: Blog
+  Meta Description: Latest articles
+  H1: Blog Posts
+  Content Length: 2500 words
+  Mobile Friendly: Yes
+  Page Speed: 2.5s
+  Backlinks: 56
+  SEO Score: 80/100
+
+Page 5: https://example.com/contact
+  Title: Contact
+  Meta Description: Get in touch
+  H1: Contact Us
+  Content Length: 800 words
+  Mobile Friendly: Yes
+  Page Speed: 1.5s
+  Backlinks: 15
+  SEO Score: 40/100
+
+============================================================
+RECOMMENDATIONS
+------------------------------------------------------------
+[!] Build backlinks for 1 page(s) with fewer than 20 backlinks
+[!] Expand content on 1 page(s) with fewer than 1500 words
+[!] Expand meta descriptions on 5 page(s) to at least 120 characters
+
+============================================================
